@@ -1,7 +1,5 @@
 package com.example.barberbitton.core;
 
-package com.example.testapp.core;
-
 
 import androidx.fragment.app.Fragment;
 

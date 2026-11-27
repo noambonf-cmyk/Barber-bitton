@@ -11,12 +11,16 @@ import androidx.fragment.app.Fragment;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 
 import com.example.barberbitton.R;
 import com.example.barberbitton.core.BaseFragment;
+import com.example.barberbitton.screens.login.LoginFragment;
+import com.example.barberbitton.screens.register.RegisterFragment;
 import com.example.barberbitton.screens.splash.SplashViewModel;
 
 public class LandingFragment extends BaseFragment<LandingViewModel> {
+    Button btntologin,btnToRegister;
 
 
     public static LandingFragment newInstance() {
@@ -33,6 +37,25 @@ public class LandingFragment extends BaseFragment<LandingViewModel> {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
         viewModel=getViewModel(LandingViewModel.class);
+        btntologin=view.findViewById(R.id.btn_landing_to_login);
+        btnToRegister=view.findViewById(R.id.btn_landing_to_register);
+
+
+        btntologin.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                navigationHost.navigateTo(LoginFragment.newInstance(),true);
+
+            }
+        });
+
+        btnToRegister.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                navigationHost.navigateTo(RegisterFragment.newInstance(), true);
+
+            }
+        });
     }
 
     @NonNull

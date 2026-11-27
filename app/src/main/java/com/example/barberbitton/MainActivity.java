@@ -13,6 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
 
+import com.example.barberbitton.core.NavigationHost;
 import com.example.barberbitton.screens.splash.SplashFragment;
 
 
