@@ -1,0 +1,17 @@
+package com.example.barberbitton.core;
+
+package com.example.testapp.core;
+
+import androidx.lifecycle.ViewModel;
+;
+
+/**
+ * Base class for every screen ViewModel. Gives subclasses the shared {@link IDatabaseService}.
+ */
+public abstract class BaseViewModel extends ViewModel {
+
+    /**
+     * The shared database service used for database operations.
+     */
+    protected final IDatabaseService databaseService = DatabaseService.getInstance();
+}
